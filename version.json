@@ -1,0 +1,6 @@
+{
+  "version": "1.0.6",
+  "changelog": "v1.0.6 更新内容：\n1. 优化手机端接收清单清空体验\n2. 新增软件内在线增量更新功能",
+  "patch_url": "https://raw.githubusercontent.com/Amerstrong/filebeam-updates/main/update_v1.0.6.zip",
+  "full_url": ""
+}
