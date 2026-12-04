@@ -1,6 +1,6 @@
 {
-  "version": "1.0.7",
-  "changelog": "v1.0.7 更新内容：\n1. 优化手机端接收清单清空体验\n2. 新增软件内在线增量更新功能\n3. 新增检查更新文字说明",
-  "patch_url": "https://raw.githubusercontent.com/Amerstrong/filebeam-updates/main/update_v1.0.7.zip",
+  "version": "1.0.8",
+  "changelog": "v1.0.8 更新内容：\n1. 修复扫码访客手机看不到共享库、电脑发文件手机收不到的问题\n2. 已接收目录被锁时，手机可用密码解锁或一键请求电脑授权\n3. 历史记录中“已发送/已接收文件”数字可点击，查看逐文件明细\n4. 经手机同意后，接收列表可显示 Apple / 华为等厂商机型（电脑端可开关）\n5. 传输统计与明细落盘保存，重启软件不丢失",
+  "patch_url": "https://raw.githubusercontent.com/Amerstrong/filebeam-updates/main/update_v1.0.8.zip",
   "full_url": ""
 }
