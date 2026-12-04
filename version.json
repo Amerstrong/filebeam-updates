@@ -1,6 +1,6 @@
 {
-  "version": "1.0.8",
-  "changelog": "v1.0.8 更新内容：\n1. 修复扫码访客手机看不到共享库、电脑发文件手机收不到的问题\n2. 已接收目录被锁时，手机可用密码解锁或一键请求电脑授权\n3. 历史记录中“已发送/已接收文件”数字可点击，查看逐文件明细\n4. 经手机同意后，接收列表可显示 Apple / 华为等厂商机型（电脑端可开关）\n5. 传输统计与明细落盘保存，重启软件不丢失",
-  "patch_url": "https://raw.githubusercontent.com/Amerstrong/filebeam-updates/main/update_v1.0.8.zip",
+  "version": "1.0.9",
+  "changelog": "v1.0.9 更新内容：\n1. 修复手机上传时事件回传给自己，导致历史记录与进度重复、看起来“传输两次”的问题\n2. 统计数字与点击后的明细统一口径，并按电脑/手机视角标明传输方向\n3. 机型识别升级：支持浏览器设备型号提示与手动填写型号（如小米14 / 华为 Mate 60 Pro）\n4. 修复访客手机看不到共享库、电脑发文件手机收不到的问题\n5. 已接收目录被锁时，手机可用密码解锁或一键请求电脑授权\n6. 传输统计与明细落盘保存，重启软件不丢失",
+  "patch_url": "https://raw.githubusercontent.com/Amerstrong/filebeam-updates/main/update_v1.0.9.zip",
   "full_url": ""
 }
