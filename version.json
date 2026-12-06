@@ -1,6 +1,10 @@
 {
-  "version": "1.1.0",
-  "changelog": "v1.1.0 更新内容：\n1. 新增苹果/安卓手机热点网段（172.20.10.x、192.168.43.x、192.168.137.x）识别，插热点时自动选中正确 IP\n2. 新增命令行参数 --ip / --port，IP 选错时可手动指定（如 FileBeam_Pro.exe --ip 172.20.10.2）\n3. 修复手机上传时事件回传给自己，导致历史记录与进度重复、看起来“传输两次”的问题\n4. 统计数字与点击后的明细统一口径，并按电脑/手机视角标明传输方向\n5. 机型识别升级：支持浏览器设备型号提示与手动填写型号（如小米14 / 华为 Mate 60 Pro）\n6. 修复访客手机看不到共享库、电脑发文件手机收不到的问题\n7. 已接收目录被锁时，手机可用密码解锁或一键请求电脑授权\n8. 传输统计与明细落盘保存，重启软件不丢失",
-  "patch_url": "https://raw.githubusercontent.com/Amerstrong/filebeam-updates/main/update_v1.1.0.zip",
-  "full_url": ""
+  "version": "1.1.1",
+  "release_date": "2026-12-06",
+  "channel": "stable",
+  "changelog": "v1.1.1 更新内容：\n1. 免费版单文件上限调整为 20MB，Pro 版不限大小；超限提示改为升级引导\n2. 「一键全部接收」「打包ZIP」升级为 Pro 专属，新增精确到毫秒的下载用时统计\n3. 修复批量下载只下到部分文件、打包 ZIP 报错的问题（逐文件流式下载 + 失败重试）\n4. 专业版文件夹打包支持大文件 ZIP64 与单文件占用跳过，不再整包失败\n5. 更新检测地址与升级包命名规范统一为 v1.1.1\n说明：本次更新包含核心程序改动（20MB 上限、批量下载引擎等），\n     请下载完整包 FileBeam_Pro_1.1.1_win64.zip 覆盖旧目录。",
+  "patch_url": "",
+  "full_url": "https://raw.githubusercontent.com/Amerstrong/filebeam-updates/main/FileBeam_Pro_1.1.1_win64.zip",
+  "incremental_available": false,
+  "min_supported_version": "1.1.0"
 }
